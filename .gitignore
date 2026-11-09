@@ -1,0 +1,12 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Secrets: API keys live here, never in git
+.env
+
+# Data: public datasets can be re-downloaded; client data must never be committed
+data/
+
+# Notebook autosaves
+.ipynb_checkpoints/
