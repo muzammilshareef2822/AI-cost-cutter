@@ -1,0 +1,9 @@
+{
+  "model": "TF-IDF + logistic regression",
+  "test_messages": 3080,
+  "accuracy": 0.8571,
+  "macro_f1": 0.8558,
+  "median_ms": 1.005,
+  "p95_ms": 2.201,
+  "api_cost_usd_per_1k": 0.0
+}
