@@ -3,3 +3,4 @@ scikit-learn
 matplotlib
 ipykernel
 python-dotenv
+openai
