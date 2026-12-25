@@ -1,0 +1,10 @@
+system,routed_pct,accuracy,macro_f1,cost_per_1k_usd,p_vs_finetuned
+Fine-tuned alone,0.0,0.91,0.9008,0.0,
+Fine-tuned + gpt-6-luna (cut-off 0.5),11.4,0.914,0.9022,0.01,0.7905
+Fine-tuned + gpt-6-luna (cut-off 0.6),18.8,0.91,0.8975,0.016,1.0
+Fine-tuned + gpt-6-luna (cut-off 0.7),25.8,0.9,0.8876,0.021,0.4583
+gpt-6-luna alone,100.0,0.83,0.7993,0.073,
+Fine-tuned + gpt-6.2-sol (cut-off 0.5),11.4,0.916,0.9037,0.138,0.6072
+Fine-tuned + gpt-6.2-sol (cut-off 0.6),18.8,0.91,0.8963,0.222,1.0
+Fine-tuned + gpt-6.2-sol (cut-off 0.7),25.8,0.904,0.8909,0.302,0.7201
+gpt-6.2-sol alone,100.0,0.85,0.8196,1.086,
