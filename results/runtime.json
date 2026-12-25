@@ -1,0 +1,11 @@
+{
+  "throughput_msgs_per_sec_laptop_cpu_batch64": 203.3,
+  "energy_wh_per_1k_msgs_estimated": 0.0392,
+  "avg_power_watts_estimated": 28.7,
+  "energy_method": "CodeCarbon offline tracker on a Windows laptop (estimate, not a power meter)",
+  "server_reference": "AWS c7i.large on-demand us-east-1, $65.15/month (checked 2026-12-25)",
+  "break_even_msgs_per_month": {
+    "gpt-6-luna": 892466,
+    "gpt-6.2-sol": 59991
+  }
+}
