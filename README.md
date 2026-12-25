@@ -103,5 +103,5 @@ results/    every measured number behind this README
 ## Author
 
 Mohammed Muzammil Shareef. Interested in what this approach could do for your own LLM workload? 
-[LinkedIn - muzammil-shareef]
+[LinkedIn](https://www.linkedin.com/in/muzammil-shareef)
 [Gmail - muzamm2822@gmail.com]
