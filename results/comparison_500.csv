@@ -2,3 +2,4 @@ model,accuracy,macro_f1,invalid_or_error,cost_per_1k_usd,median_ms
 TF-IDF baseline,0.872,0.8614,0,0.0,1.005
 gpt-6-luna,0.83,0.7993,3,0.073,981.1500000000001
 gpt-6.2-sol,0.85,0.8196,3,1.086,918.95
+Fine-tuned MiniLM-L6,0.91,0.9008,0,0.0,7.286

@@ -10,3 +10,5 @@ data/
 
 # Notebook autosaves
 .ipynb_checkpoints/
+# Trained models (large files; rebuild from code)
+models/

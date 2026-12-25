@@ -1,0 +1,13 @@
+{
+  "model": "Fine-tuned MiniLM-L6 (22M params)",
+  "test_messages": 3080,
+  "accuracy": 0.9068,
+  "macro_f1": 0.9048,
+  "accuracy_same_500": 0.91,
+  "macro_f1_same_500": 0.9008,
+  "median_ms": 7.286,
+  "p95_ms": 26.145,
+  "api_cost_usd_per_1k": 0.0,
+  "training_minutes_cpu": 25.6,
+  "epochs": 5
+}
